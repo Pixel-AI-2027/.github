@@ -10,7 +10,7 @@
 Pixel AI 2027 - top AI tools and assistants - 2027 edition.
 
 ## Repositories
-- [Pixel-Suno-AI-2027](https://github.com/Pixel-AI-2027/Pixel-Suno-AI-2027)
+- [Pixel-Suno-AI-Pro-2027](https://github.com/Pixel-AI-2027/Pixel-Suno-AI-Pro-2027)
 - [Pixel-Perplexity-Pro-2027](https://github.com/Pixel-AI-2027/Pixel-Perplexity-Pro-2027)
 
 ## Contacts
